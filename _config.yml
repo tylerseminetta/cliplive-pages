@@ -1,0 +1,13 @@
+title: Cliplive
+description: Cliplive's Community Guidelines, Terms of Use, Privacy Policy and contact page.
+markdown: kramdown
+exclude:
+  - README.md
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+kramdown:
+  input: GFM
+  hard_wrap: false
